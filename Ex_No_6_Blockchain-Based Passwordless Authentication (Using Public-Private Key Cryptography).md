@@ -102,9 +102,7 @@ Users sign a challenge with their private key for authentication.
 
 The smart contract verifies signatures to confirm identity.
 
-<img width="1915" height="997" alt="image" src="https://github.com/user-attachments/assets/fd6a22a5-32f7-4fb7-8cc6-f82ef51e2e83" />
 
-<img width="1917" height="991" alt="image" src="https://github.com/user-attachments/assets/7ef14ec8-4510-46d0-b13f-249dc54f381c" />
 
 
 
@@ -117,4 +115,10 @@ Uses Ethereum's built-in cryptographic functions.
 
 Inspired by Web3 login solutions like MetaMask authentication.
 
+# Output:
+<img width="1920" height="1200" alt="Screenshot 2026-08-27 144318" src="https://github.com/user-attachments/assets/9f54d887-f187-4ebd-86d9-bdf28687f958" />
+
+
+
 # RESULT: 
+Thus, passwordless authentication using public-private key cryptography was successfully implemented and verified on Ethereum.
