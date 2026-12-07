@@ -102,6 +102,10 @@ Users sign a challenge with their private key for authentication.
 
 The smart contract verifies signatures to confirm identity.
 
+<img width="1915" height="997" alt="image" src="https://github.com/user-attachments/assets/fd6a22a5-32f7-4fb7-8cc6-f82ef51e2e83" />
+
+<img width="1917" height="991" alt="image" src="https://github.com/user-attachments/assets/7ef14ec8-4510-46d0-b13f-249dc54f381c" />
+
 
 
 # High-Level Overview:
